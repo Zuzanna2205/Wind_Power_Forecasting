@@ -1,0 +1,7 @@
+name: orkney-wind-forecast
+
+python_env: python_env.yaml
+
+entry_points:
+  main:
+    command: "python model.py"
