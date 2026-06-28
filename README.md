@@ -1,4 +1,4 @@
-# Big Data Management (BDM) - Assignment 2: Wind Power Forecasting
+# Wind Power Forecasting
 
 This repository contains the solution for the second assignment of the Big Data Management (BDM) course. The primary goal of this project was to **train, evaluate, and deploy the best-performing model** for forecasting the wind power production in Orkney.
 
